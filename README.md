@@ -1,4 +1,4 @@
-1.Bookley
+1.Booklet
 An online digital library application.
 
 2.Technologies
